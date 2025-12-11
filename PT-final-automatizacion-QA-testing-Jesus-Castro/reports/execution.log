@@ -1,0 +1,64 @@
+2025-12-10 20:47:53,971 - automation - INFO - Pytest configured. HTML plugin active: True
+2025-12-10 20:47:54,860 - automation - INFO - Creating ApiClient for API tests.
+2025-12-10 20:47:55,258 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 20:48:00,263 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 20:48:06,495 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 20:49:11,071 - automation - ERROR - Test failed. Taking screenshot for test 'test_complete_checkout_flow'.
+2025-12-10 20:49:11,232 - automation - ERROR - Screenshot saved at: C:\Users\usuario\Desktop\proyecto-final-automation-testing-Eudes-Mieres-main\screenshots\test_complete_checkout_flow_20251210_204911.png
+2025-12-10 20:49:11,233 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 20:49:13,384 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 20:49:16,039 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 20:49:22,253 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 20:49:24,782 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 20:49:30,986 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 20:49:33,526 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 20:49:39,721 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 20:49:42,220 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 20:53:42,258 - automation - INFO - Pytest configured. HTML plugin active: True
+2025-12-10 20:53:42,527 - automation - INFO - Creating ApiClient for API tests.
+2025-12-10 20:53:42,927 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 20:53:46,829 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 20:53:53,098 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 20:54:57,749 - automation - ERROR - Test failed. Taking screenshot for test 'test_complete_checkout_flow'.
+2025-12-10 20:54:57,901 - automation - ERROR - Screenshot saved at: C:\Users\usuario\Desktop\proyecto-final-automation-testing-Eudes-Mieres-main\screenshots\test_complete_checkout_flow_20251210_205457.png
+2025-12-10 20:54:57,902 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 20:55:00,058 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 20:55:02,990 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 20:55:09,187 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 20:55:11,904 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 20:55:18,186 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 20:55:20,951 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 20:55:27,165 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 20:55:29,765 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 21:28:16,704 - automation - INFO - Pytest configured. HTML plugin active: True
+2025-12-10 21:28:51,842 - automation - INFO - Pytest configured. HTML plugin active: True
+2025-12-10 21:28:52,127 - automation - INFO - Creating ApiClient for API tests.
+2025-12-10 21:28:52,537 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 21:28:57,416 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 21:29:03,673 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 21:30:08,283 - automation - ERROR - Test failed. Taking screenshot for test 'test_complete_checkout_flow'.
+2025-12-10 21:30:08,437 - automation - ERROR - Screenshot saved at: C:\Users\usuario\Desktop\proyecto-final-automation-testing-Eudes-Mieres-main\screenshots\test_complete_checkout_flow_20251210_213008.png
+2025-12-10 21:30:08,438 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 21:30:10,609 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 21:30:14,254 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 21:30:20,591 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 21:30:23,466 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 21:42:43,686 - automation - INFO - Pytest configured. HTML plugin active: True
+2025-12-10 21:42:45,632 - automation - INFO - Creating ApiClient for API tests.
+2025-12-10 21:42:46,063 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 21:45:33,931 - automation - INFO - Pytest configured. HTML plugin active: True
+2025-12-10 21:45:34,253 - automation - INFO - Creating ApiClient for API tests.
+2025-12-10 21:45:34,682 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 21:45:38,342 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 21:45:44,579 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 21:46:49,089 - automation - ERROR - Test failed. Taking screenshot for test 'test_complete_checkout_flow'.
+2025-12-10 21:46:49,243 - automation - ERROR - Screenshot saved at: C:\Users\usuario\Desktop\proyecto-final-automation-testing-Eudes-Mieres-main\screenshots\test_complete_checkout_flow_20251210_214649.png
+2025-12-10 21:46:49,244 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 21:46:51,399 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 21:46:54,199 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 21:47:00,433 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 21:47:03,061 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 21:47:09,280 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 21:47:11,853 - automation - INFO - Quitting WebDriver instance.
+2025-12-10 21:47:18,060 - automation - INFO - Creating WebDriver instance (headless=False).
+2025-12-10 21:47:20,942 - automation - INFO - Quitting WebDriver instance.
